@@ -23,3 +23,14 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
 .vercel
+node_modules
+.svelte-kit
+build
+.vercel
+src-tauri/target
+android/build
+android/app/build
+android/.gradle
+android/local.properties
+*.apk
+*.exe
